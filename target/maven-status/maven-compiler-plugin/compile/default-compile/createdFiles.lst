@@ -1,0 +1,6 @@
+com/lab/studentmanagement/repository/StudentRepository.class
+com/lab/studentmanagement/controller/StudentController.class
+com/lab/studentmanagement/model/Student.class
+com/lab/studentmanagement/controller/HomeController.class
+com/lab/studentmanagement/StudentManagementApplication.class
+com/lab/studentmanagement/service/StudentService.class
